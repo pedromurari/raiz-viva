@@ -11,6 +11,15 @@ Fonte: cards em `cards-produtos/`. Preços: **PENDENTE**.
 | 5 | **Mel** | Nutrição + suavidade + cuidado | Mel | Mel, extrato de aveia, aveia em flocos | Barra | Âmbar |
 | 6 | **Argila Verde** | Equilíbrio, limpeza e renovação | "Inspiração Figo (L'Occitane)" | Argila verde, extrato de cacau, base glicerinada | Massageador | Verde |
 
+## Fotos reais (recebidas em 02/12, em `fotos-produtos/`)
+- No site já: Aveia & Argila Vermelha, Açafrão da Terra, Argila Verde (massageador), Mel. Recortadas e com cor corrigida.
+- **A confirmar com a Camila:**
+  - Barras brancas lisas: é o Xô Uruca? (no card ele tem alecrim e sal por cima)
+  - Massageadores verde-escuro com corda de sisal (um com bucha vegetal) e massageadores rosa: qual sabonete, e se viram produto à parte
+  - **Cachos de uva** (roxo e verde, pendurados em corda trançada): produto novo, falta nome, aroma e preço. Ótimo gancho de virada (as 12 uvas da meia-noite).
+  - Falta foto do Carvão & Aloe Vera.
+- Xô Uruca e Carvão seguem com a imagem recortada do card.
+
 ⭐ **Xô Uruca** é o carro-chefe da campanha de virada (choruca / tirar a uruca do ano).
 
 ## Leitura para a campanha de Ano Novo
