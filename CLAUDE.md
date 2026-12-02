@@ -39,6 +39,12 @@
 - `01-assets/logo` — logo/identidade
 - `01-assets/audios-camila` — áudios dela para os vídeos
 
+## Próximos passos (combinado em 02/12)
+1. Camila já viu o site e vai mandar: ajustes de informação, fotos reais dos produtos, combos/kits definitivos.
+2. Com isso: atualizar a LP (KITS/CONFIG + trocar fotos em `02-landing-page/img/`).
+3. Escrever os roteiros (copies) dos vídeos para a Camila gravar o áudio.
+4. Montar o agente editor que anima os vídeos (áudio dela + fotos dos sabonetes + praia), no estilo dos vídeos do projeto IDM.
+
 ## Pendências (aguardando o usuário)
 - Fotos reais dos produtos (os cards parecem montagens; pra LP/anúncio foto real converte melhor)
 - Logo em PNG transparente (ou arquivo original)
