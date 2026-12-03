@@ -48,7 +48,7 @@
 ## Pendências (aguardando o usuário)
 - Fotos reais dos produtos (os cards parecem montagens; pra LP/anúncio foto real converte melhor)
 - Logo em PNG transparente (ou arquivo original)
-- Lista dos kits: nome, o que vem em cada um, preço
+- Preço do Kit Xô Uruca (definido o kit em 03/12: ver `01-assets/KIT-XO-URUCA.md`)
 - Fotos dos produtos
 - Forma de compra: WhatsApp? link de pagamento? entrega/retirada, frete por cidade
 - Prazo limite pra pedido/entrega antes do dia 31
