@@ -28,7 +28,7 @@
 - Cuidado: não fazer alegação médica/terapêutica (Anvisa) — falar de ritual, sensação, ingredientes.
 
 ## Entregas
-1. **Landing page de venda** da oferta de fim de ano → `02-landing-page/index.html` (HTML estático, sem build). Kits, preços, sabonetes, WhatsApp e prazo ficam no bloco `CONFIG`/`KITS`/`SABONETES` no `<script>` do fim do arquivo. Fotos em `02-landing-page/img/` (por enquanto recortadas dos cards; trocar pelas reais com o mesmo nome). Preview: `.claude/launch.json` → "landing-page" (porta 4321).
+1. **Landing page de venda** da oferta de fim de ano → `02-landing-page/index.html` (HTML estático, sem build). Kits, preços, sabonetes, WhatsApp e prazo ficam no bloco `CONFIG`/`KIT`/`SABONETES` no `<script>` do fim do arquivo. Fotos em `02-landing-page/img/` (por enquanto recortadas dos cards; trocar pelas reais com o mesmo nome). Preview: `.claude/launch.json` → "landing-page" (porta 4321).
    - **No ar:** https://raiz-viva-eight.vercel.app · GitHub `pedromurari/raiz-viva` (branch `main`, push = deploy automático). Vercel time "Pedro's projects"; `vercel.json` na raiz aponta `outputDirectory: 02-landing-page`. O conector Vercel daqui só lê (criar projeto dá 403).
 2. **Instagram**: renomear perfil + bio + linha de posts da marca nova → `03-instagram/`
 3. **Vídeos animados** (conteúdo e anúncio) no mesmo estilo dos vídeos do projeto IDM: áudio da Camila + fotos dos sabonetes animadas + fotos de praia → `04-videos/`
@@ -41,7 +41,7 @@
 
 ## Próximos passos (combinado em 02/12)
 1. Camila já viu o site e vai mandar: ajustes de informação, fotos reais dos produtos, combos/kits definitivos.
-2. Com isso: atualizar a LP (KITS/CONFIG + trocar fotos em `02-landing-page/img/`).
+2. Com isso: atualizar a LP (KIT/CONFIG + trocar fotos em `02-landing-page/img/`).
 3. Escrever os roteiros (copies) dos vídeos para a Camila gravar o áudio.
 4. Montar o agente editor que anima os vídeos (áudio dela + fotos dos sabonetes + praia), no estilo dos vídeos do projeto IDM.
 
