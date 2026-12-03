@@ -9,7 +9,7 @@ CTA principal: [PENDENTE: WhatsApp com mensagem pronta ou link de pagamento].
 - Fundo: mar/praia no fim de tarde + sabonete Xô Uruca em primeiro plano (foto real)
 - Headline (opções):
   - "Tire a uruca de 2026 antes de pisar em 2027."
-  - "A choruca da virada começa no banho."
+  - "O Xô Uruca da virada começa no banho."
   - "Xô, uruca! O ritual de ervas pra entrar no Ano Novo leve."
 - Sub: Sabonetes artesanais de ervas, feitos à mão aqui em Peruíbe. Kits de virada com entrega no Litoral Sul.
 - Botão: **Quero meu kit da virada**
@@ -50,7 +50,7 @@ Mapa simples: Peruíbe · Itanhaém · Mongaguá · Praia Grande · São Vicente
 ## 9. FAQ
 - Serve pra qualquer tipo de pele?
 - Quanto tempo dura uma barra?
-- Tem que ser religioso pra fazer a choruca? (Não. É ritual de renovação, cada um vive do seu jeito.)
+- Tem que ser religioso pra fazer o ritual? (Não. É ritual de renovação, cada um vive do seu jeito.)
 - Como pago? Como recebo?
 - Dá pra mandar de presente direto pra outra pessoa?
 

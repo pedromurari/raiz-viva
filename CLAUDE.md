@@ -17,7 +17,7 @@
 
 ## Oferta atual (dez/2026 → início de 2027)
 - **Kits de fim de ano / virada** de sabonetes artesanais.
-- Conceito central: **"Choruca" — tirar a uruca do ano**. Banho de limpeza/descarrego pra entrar no Ano Novo leve. Ritual da virada.
+- Conceito central: **"Xô Uruca" — tirar a uruca do ano** (escreve-se sempre "Xô Uruca"; "choruca" foi erro de transcrição, a Camila corrigiu em 03/12). Banho de limpeza/descarrego pra entrar no Ano Novo leve. Ritual da virada.
 - Público: **Litoral Sul de SP** — Peruíbe, Itanhaém, Mongaguá, Praia Grande, Santos (e região). Venda/entrega local.
 - Estética: praia, virada de ano, ervas, leveza, branco/natural.
 

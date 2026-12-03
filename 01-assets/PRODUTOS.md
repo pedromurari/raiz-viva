@@ -20,7 +20,7 @@ Fonte: cards em `cards-produtos/`. Preços: **PENDENTE**.
   - Falta foto do Carvão & Aloe Vera.
 - Xô Uruca e Carvão seguem com a imagem recortada do card.
 
-⭐ **Xô Uruca** é o carro-chefe da campanha de virada (choruca / tirar a uruca do ano).
+⭐ **Xô Uruca** é o carro-chefe da campanha de virada (Xô Uruca: tirar a uruca do ano).
 
 ## Leitura para a campanha de Ano Novo
 - **Ritual da virada / limpeza** → Xô Uruca (protagonista), Carvão & Aloe (limpeza profunda)
