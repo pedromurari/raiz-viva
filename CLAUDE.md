@@ -50,7 +50,7 @@
 - Logo em PNG transparente (ou arquivo original)
 - Preço do Kit Xô Uruca (definido o kit em 03/12: ver `01-assets/KIT-XO-URUCA.md`)
 - Fotos dos produtos
-- Forma de compra: WhatsApp? link de pagamento? entrega/retirada, frete por cidade
+- Forma de compra: WhatsApp (13) 99696-1688 já no site; falta definir frete/retirada por cidade
 - Prazo limite pra pedido/entrega antes do dia 31
 - Logo / cores, se já existirem
 - Áudios da Camila
